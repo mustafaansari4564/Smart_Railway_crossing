@@ -231,6 +231,7 @@ void moveGateSlowly(int targetAngle) {
       digitalWrite(buzzerPin, !digitalRead(buzzerPin)); // flip buzzer on/off
     }
 
+    server.handleClient();   // keep the dashboard updating while the gate moves
     delay(servoStepDelay);
   }
 
